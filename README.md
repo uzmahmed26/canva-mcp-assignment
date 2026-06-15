@@ -1,111 +1,72 @@
-# Canva Automation Project (AI Agent Workflow System)
+# 🚀 Canva Automation Project (Agentic Workflow System)
 
-## 🚀 Overview
-
-This project is part of a **GIAIC class assignment** where I implemented an AI-powered automation system using the **Canva MCP Server**.
-
-The system transforms AI into a **content production agent** capable of generating, selecting, and exporting professional social media designs from structured inputs.
-
-It demonstrates the shift from manual design workflows → **AI-driven agentic workflows**.
+This project demonstrates an **AI-driven automation system** built using the **Canva MCP Server**. It shifts content production from manual design processes to **automated agentic workflows**.
 
 ---
 
-## 🧠 Core Concept
+## 🎨 Generated Design Preview
 
-This project is based on the **Agent Factory philosophy**, where AI systems behave like digital employees (Digital FTEs).
+![LinkedIn Square Post](design..png)
 
-Instead of using tools manually, we design **AI workflows that execute tasks autonomously**.
-
-### Key Idea:
-Human defines intent → AI executes → Human verifies (10–80–10 model)
+*Automated via AI agent workflow.*
 
 ---
 
-## 📁 Project Structure
+## 📖 Overview
+
+As part of a **GIAIC class assignment**, this project showcases how an AI agent can act as a **full-scale design studio**. The agent manages the end-to-end process: generating, selecting, and exporting professional social media assets from structured inputs.
+
+### 🧠 Core Philosophy
+We are moving from **software tools** to **AI Agent Systems**, where humans design systems that AI tools execute autonomously—the **10–80–10 agentic model**.
+
+---
+
+## 🏗️ Project Structure
 
 ```text
-C:\Users\laptop world\Desktop\canva\
-├── .gemini/              # Local configuration and AI environment settings
-├── outputs/              # Final generated outputs and documentation
-│   ├── design_specs.md   # Design requirements + generated specs
-│   └── linkedin_post.txt # AI-generated LinkedIn post output
-├── prompts/              # Master prompt system for generation logic
+├── .gemini/              # Local AI environment and settings
+├── outputs/              # Final generated assets
+│   ├── design_specs.md   # Design requirements and metadata
+│   └── design..png       # Final generated LinkedIn post image
+├── prompts/              # Master prompt logic
 │   └── master_prompt.md
-├── skills/               # Modular AI agent skills
+├── skills/               # Modular agent skill definitions
 │   ├── design_skill.md
 │   └── linkedin_skill.md
-├── .gitignore            # Files excluded from version control
+├── .gitignore            # Version control exclusions
 └── README.md             # Project documentation
+```
 
-⚙️ Workflow Architecture
-1️⃣ Specification Layer
+---
 
-Design requirements are defined in:
-outputs/design_specs.md
+## ⚡ Workflow Architecture
 
-2️⃣ Generation Layer
+| Step | Action | Tool |
+| :--- | :--- | :--- |
+| **1. Specification** | Define requirements in `design_specs.md` | Manual |
+| **2. Generation** | Create multiple design candidates | `mcp_canva_generate-design` |
+| **3. Conversion** | Select candidate & create editable project | `mcp_canva_create-design-from-candidate` |
+| **4. Verification** | Validate export formats | `mcp_canva_get-export-formats` |
+| **5. Export** | Final asset export | `mcp_canva_export-design` |
+| **6. Documentation** | Log links in `design_specs.md` | Manual |
 
-AI generates multiple design candidates using:
+---
 
-mcp_canva_generate-design
-3️⃣ Selection & Conversion Layer
+## 🔗 Design Resources
 
-Best design is selected and converted into a Canva project:
+| Asset | Link |
+| :--- | :--- |
+| **Edit/View Design** | [Canva Design Editor](https://www.canva.com/d/8sq6M4gcRoumIEs) |
 
-mcp_canva_create-design-from-candidate
-4️⃣ Verification Layer
+---
 
-Export capabilities are checked using:
+## 💡 Key Learnings
 
-mcp_canva_get-export-formats
-5️⃣ Export Layer
+*   **Execution Systems:** AI is no longer just for text—it's for running full-scale, automated execution pipelines.
+*   **Structured Prompting:** Clear, modular prompting ensures consistent results, far superior to random, open-ended requests.
+*   **Tool Interoperability:** Integrating AI with platforms like Canva enables unified, multi-platform workflows.
 
-Final asset is exported:
+---
 
-mcp_canva_export-design
-6️⃣ Documentation Layer
-
-Final output links are stored in:
-outputs/design_specs.md
-
-💡 Key Learnings
-🔹 AI is becoming an execution system
-
-Not just generating content — but running full workflows.
-
-🔹 Markdown is critical for AI systems
-
-It acts as the instruction layer for AI agents.
-
-🔹 MCP enables tool interoperability
-
-Different tools like AI + Canva can work as a unified system.
-
-🔹 Structured workflows > random prompting
-
-Clear instructions produce consistent and scalable outputs.
-
-📌 Generated Design Details
-Campaign: LinkedIn Promotion
-Design Title: AI-powered Canva Automation System
-Edit URL: https://www.canva.com/d/8sq6M4gcRoumIEs
-Exported PNG: Generated via MCP automation pipeline
-🚀 Impact
-
-This system replaces manual design workflows with an AI agent pipeline that can:
-
-Generate content ideas
-Create structured LinkedIn posts
-Produce multiple design variations
-Export final assets automatically
-🧠 Final Insight
-
-We are moving from:
-
-Software Tools → AI Agent Systems
-
-Where humans no longer just use tools — they design systems that tools execute automatically.
-
-🏷️ Tags
-
+## 🏷️ Tags
 #AI #AgentFactory #CanvaMCP #Automation #GIAIC #AIEngineering #PromptEngineering #FutureOfWork #DigitalFTE
